@@ -8,6 +8,11 @@ claim: >-
   Its origin is unknown. Possible causes include an impact, an eroded dome and buried magma.
 claim_type: new discovery
 kind: circular-structure
+topic: geology
+unesco:
+  - Geomorphology
+  - Deserts
+  - Mali
 categories:
   - elevation-models
   - satellite-imagery
