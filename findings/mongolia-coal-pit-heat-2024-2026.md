@@ -9,6 +9,10 @@ claim: >-
   was hot in all 29 from May 2024 to December 2026. Burning coal is the likely cause. We found no public report of either.
 claim_type: change detection
 kind: surface-heat
+topic: environment
+unesco:
+  - Coal mining
+  - Heat
 categories:
   - satellite-imagery
   - thermal

@@ -9,6 +9,10 @@ claim: >-
   broke loose at the start of December in 2018. Solid ice remained about 1 km to the west.
 claim_type: change detection
 kind: sea-ice-breakup
+topic: hydrology
+unesco:
+  - Sea ice
+  - Antarctic regions
 categories:
   - satellite-imagery
   - radar

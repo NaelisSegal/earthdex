@@ -14,6 +14,10 @@ claim: >-
   not found this 37-second pattern described in published literature.
 claim_type: new discovery
 kind: ocean-acoustic-signal
+topic: biology
+unesco:
+  - Acoustics
+  - Indian Ocean
 categories:
   - sensor-records
 status: multi-source
