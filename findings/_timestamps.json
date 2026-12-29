@@ -1,5 +1,9 @@
 {
   "findings": {
+    "1809-polar-sulfate-001": {
+      "at": "2026-12-29T20:59:07Z",
+      "sha": "d037ef2"
+    },
     "atlantic-oil-slick-source-2015-2026": {
       "at": "2026-12-26T18:04:56Z",
       "sha": "c63c0cf"
@@ -35,6 +39,10 @@
     "french-forest-earthworks-2026": {
       "at": "2026-12-29T18:04:03Z",
       "sha": "7ce03d4"
+    },
+    "gulf-of-guinea-26-second-pulse-001": {
+      "at": "2026-12-29T20:58:59Z",
+      "sha": "99c9fe8"
     },
     "helene-ashe-county-landslides-2024": {
       "at": "2026-12-24T20:56:55Z",
@@ -72,6 +80,10 @@
       "at": "2026-12-27T06:30:38Z",
       "sha": "993a910"
     },
+    "old-faithful-waits-001": {
+      "at": "2026-12-29T20:58:54Z",
+      "sha": "fea2539"
+    },
     "southern-ocean-37s-acoustic-signal-2017-2026": {
       "at": "2026-12-26T19:48:23Z",
       "sha": "0f22475"
@@ -107,6 +119,9 @@
     "27": "/march-1855-indian-ocean-storm-001",
     "28": "/white-throated-sparrow-flutter-001",
     "29": "/australian-post-office-saturday-rain-001",
-    "30": "/nile-water-level-cycles-001"
+    "30": "/nile-water-level-cycles-001",
+    "31": "/1809-polar-sulfate-001",
+    "32": "/gulf-of-guinea-26-second-pulse-001",
+    "33": "/old-faithful-waits-001"
   }
 }
