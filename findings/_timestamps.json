@@ -4,6 +4,10 @@
       "at": "2026-12-26T18:04:56Z",
       "sha": "c63c0cf"
     },
+    "australian-post-office-saturday-rain-001": {
+      "at": "2026-12-29T20:58:09Z",
+      "sha": "7fe4ba9"
+    },
     "bolivia-river-breakthrough-forecast-2031": {
       "at": "2026-12-25T17:47:14Z",
       "sha": "4aa0e12"
@@ -19,6 +23,10 @@
     "cyclone-island-yemen-2026": {
       "at": "2026-12-28T12:28:09Z",
       "sha": "6dfc757"
+    },
+    "dart-hourly-dip-001": {
+      "at": "2026-12-29T20:58:34Z",
+      "sha": "e14fb89"
     },
     "forest-ring-bank-2026": {
       "at": "2026-12-28T17:02:12Z",
@@ -44,9 +52,17 @@
       "at": "2026-12-28T10:09:32Z",
       "sha": "2319f3b"
     },
+    "march-1855-indian-ocean-storm-001": {
+      "at": "2026-12-29T20:58:25Z",
+      "sha": "44c5c59"
+    },
     "mongolia-coal-pit-heat-2024-2026": {
       "at": "2026-12-26T21:59:59Z",
       "sha": "9eeb5e9"
+    },
+    "nile-water-level-cycles-001": {
+      "at": "2026-12-29T20:58:01Z",
+      "sha": "f7338be"
     },
     "north-greenland-ice-dammed-lake-flood-2023": {
       "at": "2026-12-26T00:06:21Z",
@@ -59,6 +75,10 @@
     "southern-ocean-37s-acoustic-signal-2017-2026": {
       "at": "2026-12-26T19:48:23Z",
       "sha": "0f22475"
+    },
+    "white-throated-sparrow-flutter-001": {
+      "at": "2026-12-29T20:58:17Z",
+      "sha": "198e34f"
     }
   },
   "followups": {},
@@ -82,6 +102,11 @@
     "22": "/mabar-plain-sinking-2026",
     "23": "/cyclone-island-yemen-2026",
     "24": "/karumba-dawn-waves-2026",
-    "25": "/french-forest-earthworks-2026"
+    "25": "/french-forest-earthworks-2026",
+    "26": "/dart-hourly-dip-001",
+    "27": "/march-1855-indian-ocean-storm-001",
+    "28": "/white-throated-sparrow-flutter-001",
+    "29": "/australian-post-office-saturday-rain-001",
+    "30": "/nile-water-level-cycles-001"
   }
 }
