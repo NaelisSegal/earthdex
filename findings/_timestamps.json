@@ -4,6 +4,10 @@
       "at": "2026-12-29T20:59:07Z",
       "sha": "d037ef2"
     },
+    "52-hz-cetacean-call-001": {
+      "at": "2026-12-29T20:59:46Z",
+      "sha": "7460b92"
+    },
     "atlantic-oil-slick-source-2015-2026": {
       "at": "2026-12-26T18:04:56Z",
       "sha": "c63c0cf"
@@ -88,6 +92,10 @@
       "at": "2026-12-26T19:48:23Z",
       "sha": "0f22475"
     },
+    "tree-growth-lows-001": {
+      "at": "2026-12-29T20:59:53Z",
+      "sha": "f2c8c4d"
+    },
     "white-throated-sparrow-flutter-001": {
       "at": "2026-12-29T20:58:17Z",
       "sha": "198e34f"
@@ -122,6 +130,8 @@
     "30": "/nile-water-level-cycles-001",
     "31": "/1809-polar-sulfate-001",
     "32": "/gulf-of-guinea-26-second-pulse-001",
-    "33": "/old-faithful-waits-001"
+    "33": "/old-faithful-waits-001",
+    "34": "/tree-growth-lows-001",
+    "35": "/52-hz-cetacean-call-001"
   }
 }
