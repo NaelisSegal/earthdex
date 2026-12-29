@@ -16,6 +16,10 @@
       "at": "2026-12-29T20:58:09Z",
       "sha": "7fe4ba9"
     },
+    "bird-mammal-record-gaps-001": {
+      "at": "2026-12-29T21:07:46Z",
+      "sha": "d15f002"
+    },
     "bolivia-river-breakthrough-forecast-2031": {
       "at": "2026-12-25T17:47:14Z",
       "sha": "4aa0e12"
@@ -40,9 +44,17 @@
       "at": "2026-12-29T20:58:34Z",
       "sha": "e14fb89"
     },
+    "fast-dinosaur-trackway-clustering-001": {
+      "at": "2026-12-29T21:07:40Z",
+      "sha": "b716738"
+    },
     "forest-ring-bank-2026": {
       "at": "2026-12-28T17:02:12Z",
       "sha": "7d2187e"
+    },
+    "four-year-early-cicadas-001": {
+      "at": "2026-12-29T21:08:01Z",
+      "sha": "920c9b7"
     },
     "french-forest-earthworks-2026": {
       "at": "2026-12-29T18:04:03Z",
@@ -100,6 +112,10 @@
       "at": "2026-12-29T20:58:54Z",
       "sha": "fea2539"
     },
+    "roman-road-detours-001": {
+      "at": "2026-12-29T21:07:35Z",
+      "sha": "561003a"
+    },
     "southern-ocean-37s-acoustic-signal-2017-2026": {
       "at": "2026-12-26T19:48:23Z",
       "sha": "0f22475"
@@ -111,6 +127,10 @@
     "tree-growth-lows-001": {
       "at": "2026-12-29T20:59:53Z",
       "sha": "f2c8c4d"
+    },
+    "unlisted-us-shocks-001": {
+      "at": "2026-12-29T21:07:53Z",
+      "sha": "f0f173c"
     },
     "white-throated-sparrow-flutter-001": {
       "at": "2026-12-29T20:58:17Z",
@@ -152,6 +172,11 @@
     "36": "/global-tidal-earthquake-timing-001",
     "37": "/stockholm-spring-temperature-gap-001",
     "38": "/marine-extinction-cycle-27myr-001",
-    "39": "/coda-vowel-switching-001"
+    "39": "/coda-vowel-switching-001",
+    "40": "/four-year-early-cicadas-001",
+    "41": "/unlisted-us-shocks-001",
+    "42": "/bird-mammal-record-gaps-001",
+    "43": "/fast-dinosaur-trackway-clustering-001",
+    "44": "/roman-road-detours-001"
   }
 }
