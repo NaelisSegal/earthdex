@@ -24,6 +24,10 @@
       "at": "2026-12-28T17:02:12Z",
       "sha": "7d2187e"
     },
+    "french-forest-earthworks-2026": {
+      "at": "2026-12-29T18:04:03Z",
+      "sha": "7ce03d4"
+    },
     "helene-ashe-county-landslides-2024": {
       "at": "2026-12-24T20:56:55Z",
       "sha": "ef88846"
@@ -77,6 +81,7 @@
     "21": "/libya-smooth-domes-2026",
     "22": "/mabar-plain-sinking-2026",
     "23": "/cyclone-island-yemen-2026",
-    "24": "/karumba-dawn-waves-2026"
+    "24": "/karumba-dawn-waves-2026",
+    "25": "/french-forest-earthworks-2026"
   }
 }
