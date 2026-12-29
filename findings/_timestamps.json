@@ -44,6 +44,10 @@
       "at": "2026-12-29T20:58:34Z",
       "sha": "e14fb89"
     },
+    "english-church-alignment-001": {
+      "at": "2026-12-29T21:08:25Z",
+      "sha": "3eebc06"
+    },
     "fast-dinosaur-trackway-clustering-001": {
       "at": "2026-12-29T21:07:40Z",
       "sha": "b716738"
@@ -55,6 +59,10 @@
     "four-year-early-cicadas-001": {
       "at": "2026-12-29T21:08:01Z",
       "sha": "920c9b7"
+    },
+    "french-cave-sign-pairs-001": {
+      "at": "2026-12-29T21:08:19Z",
+      "sha": "9edb3f7"
     },
     "french-forest-earthworks-2026": {
       "at": "2026-12-29T18:04:03Z",
@@ -177,6 +185,8 @@
     "41": "/unlisted-us-shocks-001",
     "42": "/bird-mammal-record-gaps-001",
     "43": "/fast-dinosaur-trackway-clustering-001",
-    "44": "/roman-road-detours-001"
+    "44": "/roman-road-detours-001",
+    "45": "/english-church-alignment-001",
+    "46": "/french-cave-sign-pairs-001"
   }
 }
