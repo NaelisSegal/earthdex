@@ -16,6 +16,10 @@
       "at": "2026-12-29T20:58:09Z",
       "sha": "7fe4ba9"
     },
+    "bermuda-triangle-multimodality-audit-2026": {
+      "at": "2026-12-29T23:48:43Z",
+      "sha": "f067f8f"
+    },
     "bird-mammal-record-gaps-001": {
       "at": "2026-12-29T21:07:46Z",
       "sha": "d15f002"
@@ -68,6 +72,10 @@
       "at": "2026-12-29T18:04:03Z",
       "sha": "7ce03d4"
     },
+    "global-seismic-precursor-audit-2026": {
+      "at": "2026-12-29T23:48:47Z",
+      "sha": "bbbea40"
+    },
     "global-tidal-earthquake-timing-001": {
       "at": "2026-12-29T21:07:15Z",
       "sha": "5caacc0"
@@ -119,6 +127,10 @@
     "old-faithful-waits-001": {
       "at": "2026-12-29T20:58:54Z",
       "sha": "fea2539"
+    },
+    "rogue-wave-azevedo-precursor-audit-2026": {
+      "at": "2026-12-29T23:48:52Z",
+      "sha": "e2f4bb2"
     },
     "roman-road-detours-001": {
       "at": "2026-12-29T21:07:35Z",
@@ -187,6 +199,9 @@
     "43": "/fast-dinosaur-trackway-clustering-001",
     "44": "/roman-road-detours-001",
     "45": "/english-church-alignment-001",
-    "46": "/french-cave-sign-pairs-001"
+    "46": "/french-cave-sign-pairs-001",
+    "47": "/rogue-wave-azevedo-precursor-audit-2026",
+    "48": "/global-seismic-precursor-audit-2026",
+    "49": "/bermuda-triangle-multimodality-audit-2026"
   }
 }
