@@ -28,6 +28,10 @@
       "at": "2026-12-26T21:59:54Z",
       "sha": "bf38925"
     },
+    "coda-vowel-switching-001": {
+      "at": "2026-12-29T21:06:55Z",
+      "sha": "519c5ae"
+    },
     "cyclone-island-yemen-2026": {
       "at": "2026-12-28T12:28:09Z",
       "sha": "6dfc757"
@@ -43,6 +47,10 @@
     "french-forest-earthworks-2026": {
       "at": "2026-12-29T18:04:03Z",
       "sha": "7ce03d4"
+    },
+    "global-tidal-earthquake-timing-001": {
+      "at": "2026-12-29T21:07:15Z",
+      "sha": "5caacc0"
     },
     "gulf-of-guinea-26-second-pulse-001": {
       "at": "2026-12-29T20:58:59Z",
@@ -68,6 +76,10 @@
       "at": "2026-12-29T20:58:25Z",
       "sha": "44c5c59"
     },
+    "marine-extinction-cycle-27myr-001": {
+      "at": "2026-12-29T21:07:02Z",
+      "sha": "f2091ba"
+    },
     "mongolia-coal-pit-heat-2024-2026": {
       "at": "2026-12-26T21:59:59Z",
       "sha": "9eeb5e9"
@@ -91,6 +103,10 @@
     "southern-ocean-37s-acoustic-signal-2017-2026": {
       "at": "2026-12-26T19:48:23Z",
       "sha": "0f22475"
+    },
+    "stockholm-spring-temperature-gap-001": {
+      "at": "2026-12-29T21:07:08Z",
+      "sha": "e2e26fb"
     },
     "tree-growth-lows-001": {
       "at": "2026-12-29T20:59:53Z",
@@ -132,6 +148,10 @@
     "32": "/gulf-of-guinea-26-second-pulse-001",
     "33": "/old-faithful-waits-001",
     "34": "/tree-growth-lows-001",
-    "35": "/52-hz-cetacean-call-001"
+    "35": "/52-hz-cetacean-call-001",
+    "36": "/global-tidal-earthquake-timing-001",
+    "37": "/stockholm-spring-temperature-gap-001",
+    "38": "/marine-extinction-cycle-27myr-001",
+    "39": "/coda-vowel-switching-001"
   }
 }
