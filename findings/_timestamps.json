@@ -140,6 +140,10 @@
       "at": "2026-12-28T09:11:14Z",
       "sha": "0fe7418"
     },
+    "lithuania-mounds-hillforts-2026": {
+      "at": "2026-12-30T12:57:24Z",
+      "sha": "9b50315"
+    },
     "mabar-plain-sinking-2026": {
       "at": "2026-12-28T10:09:32Z",
       "sha": "2319f3b"
@@ -277,6 +281,7 @@
     "61": "/calipso-hunga-tonga-plume-2026",
     "62": "/kilauea-ep59-multimodality-2026",
     "63": "/hurricane-ri-multimodality-2026",
-    "64": "/alaska-fjord-slope-changes-2025-2026"
+    "64": "/alaska-fjord-slope-changes-2025-2026",
+    "65": "/lithuania-mounds-hillforts-2026"
   }
 }
