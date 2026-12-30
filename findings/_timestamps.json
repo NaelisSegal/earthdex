@@ -40,6 +40,10 @@
       "at": "2026-12-26T21:59:54Z",
       "sha": "bf38925"
     },
+    "cdip-deepwater-rogue-waves-2026": {
+      "at": "2026-12-30T00:14:18Z",
+      "sha": "fce310b"
+    },
     "coda-vowel-switching-001": {
       "at": "2026-12-29T21:06:55Z",
       "sha": "519c5ae"
@@ -152,6 +156,10 @@
       "at": "2026-12-30T00:13:55Z",
       "sha": "9a05c1b"
     },
+    "sinkholes-everywhere-four-realm-audit-2026": {
+      "at": "2026-12-30T00:14:12Z",
+      "sha": "1185450"
+    },
     "southern-ocean-37s-acoustic-signal-2017-2026": {
       "at": "2026-12-26T19:48:23Z",
       "sha": "0f22475"
@@ -222,6 +230,8 @@
     "50": "/dinosaur-discovery-forecast-2026",
     "51": "/sea-giants-forecast-2026",
     "52": "/antarctic-seamount-2026",
-    "53": "/emit-methane-ghgrp-crossmatch-2026"
+    "53": "/emit-methane-ghgrp-crossmatch-2026",
+    "54": "/cdip-deepwater-rogue-waves-2026",
+    "55": "/sinkholes-everywhere-four-realm-audit-2026"
   }
 }
