@@ -108,6 +108,10 @@
       "at": "2026-12-28T16:47:19Z",
       "sha": "59b9596"
     },
+    "laquila-2009-radon-foreshock-forensics-2026": {
+      "at": "2026-12-30T00:14:46Z",
+      "sha": "c48fe9b"
+    },
     "libya-smooth-domes-2026": {
       "at": "2026-12-28T09:11:14Z",
       "sha": "0fe7418"
@@ -232,6 +236,7 @@
     "52": "/antarctic-seamount-2026",
     "53": "/emit-methane-ghgrp-crossmatch-2026",
     "54": "/cdip-deepwater-rogue-waves-2026",
-    "55": "/sinkholes-everywhere-four-realm-audit-2026"
+    "55": "/sinkholes-everywhere-four-realm-audit-2026",
+    "56": "/laquila-2009-radon-foreshock-forensics-2026"
   }
 }
