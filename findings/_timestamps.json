@@ -8,6 +8,10 @@
       "at": "2026-12-29T20:59:46Z",
       "sha": "7460b92"
     },
+    "antarctic-seamount-2026": {
+      "at": "2026-12-30T00:13:49Z",
+      "sha": "08bc5ed"
+    },
     "atlantic-oil-slick-source-2015-2026": {
       "at": "2026-12-26T18:04:56Z",
       "sha": "c63c0cf"
@@ -51,6 +55,10 @@
     "dinosaur-discovery-forecast-2026": {
       "at": "2026-12-30T00:13:25Z",
       "sha": "e1f3e6b"
+    },
+    "emit-methane-ghgrp-crossmatch-2026": {
+      "at": "2026-12-30T00:13:44Z",
+      "sha": "75e7a67"
     },
     "english-church-alignment-001": {
       "at": "2026-12-29T21:08:25Z",
@@ -140,6 +148,10 @@
       "at": "2026-12-29T21:07:35Z",
       "sha": "561003a"
     },
+    "sea-giants-forecast-2026": {
+      "at": "2026-12-30T00:13:55Z",
+      "sha": "9a05c1b"
+    },
     "southern-ocean-37s-acoustic-signal-2017-2026": {
       "at": "2026-12-26T19:48:23Z",
       "sha": "0f22475"
@@ -207,6 +219,9 @@
     "47": "/rogue-wave-azevedo-precursor-audit-2026",
     "48": "/global-seismic-precursor-audit-2026",
     "49": "/bermuda-triangle-multimodality-audit-2026",
-    "50": "/dinosaur-discovery-forecast-2026"
+    "50": "/dinosaur-discovery-forecast-2026",
+    "51": "/sea-giants-forecast-2026",
+    "52": "/antarctic-seamount-2026",
+    "53": "/emit-methane-ghgrp-crossmatch-2026"
   }
 }
