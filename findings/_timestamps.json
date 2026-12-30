@@ -68,9 +68,17 @@
       "at": "2026-12-29T21:08:25Z",
       "sha": "3eebc06"
     },
+    "european-weather-sayings-julian-audit-2026": {
+      "at": "2026-12-30T00:15:11Z",
+      "sha": "09ef0ac"
+    },
     "fast-dinosaur-trackway-clustering-001": {
       "at": "2026-12-29T21:07:40Z",
       "sha": "b716738"
+    },
+    "florida-bluetopo-blue-holes-audit-2026": {
+      "at": "2026-12-30T00:15:04Z",
+      "sha": "2ee2b58"
     },
     "forest-ring-bank-2026": {
       "at": "2026-12-28T17:02:12Z",
@@ -237,6 +245,8 @@
     "53": "/emit-methane-ghgrp-crossmatch-2026",
     "54": "/cdip-deepwater-rogue-waves-2026",
     "55": "/sinkholes-everywhere-four-realm-audit-2026",
-    "56": "/laquila-2009-radon-foreshock-forensics-2026"
+    "56": "/laquila-2009-radon-foreshock-forensics-2026",
+    "57": "/european-weather-sayings-julian-audit-2026",
+    "58": "/florida-bluetopo-blue-holes-audit-2026"
   }
 }
