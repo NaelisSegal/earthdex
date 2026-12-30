@@ -120,6 +120,10 @@
       "at": "2026-12-28T16:47:19Z",
       "sha": "59b9596"
     },
+    "kilauea-ep59-multimodality-2026": {
+      "at": "2026-12-30T02:28:33Z",
+      "sha": "ca2f21c"
+    },
     "laquila-2009-radon-foreshock-forensics-2026": {
       "at": "2026-12-30T00:14:46Z",
       "sha": "c48fe9b"
@@ -262,6 +266,7 @@
     "58": "/florida-bluetopo-blue-holes-audit-2026",
     "59": "/yarrabubba-map-position-2026",
     "60": "/nh-treering-evolv2k-orphan-shocks",
-    "61": "/calipso-hunga-tonga-plume-2026"
+    "61": "/calipso-hunga-tonga-plume-2026",
+    "62": "/kilauea-ep59-multimodality-2026"
   }
 }
