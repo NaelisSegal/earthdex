@@ -180,6 +180,10 @@
       "at": "2026-12-29T20:58:54Z",
       "sha": "fea2539"
     },
+    "pacific-coda-timing-001": {
+      "at": "2026-12-30T17:52:56Z",
+      "sha": "0db711e"
+    },
     "rogue-wave-azevedo-precursor-audit-2026": {
       "at": "2026-12-29T23:48:52Z",
       "sha": "e2f4bb2"
@@ -282,6 +286,7 @@
     "62": "/kilauea-ep59-multimodality-2026",
     "63": "/hurricane-ri-multimodality-2026",
     "64": "/alaska-fjord-slope-changes-2025-2026",
-    "65": "/lithuania-mounds-hillforts-2026"
+    "65": "/lithuania-mounds-hillforts-2026",
+    "66": "/pacific-coda-timing-001"
   }
 }
