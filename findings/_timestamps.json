@@ -229,7 +229,12 @@
       "sha": "1be3112"
     }
   },
-  "followups": {},
+  "followups": {
+    "kilauea-ep59-multimodality-2026/continuous-2026-false-alarms": {
+      "at": "2026-12-31T09:18:45Z",
+      "sha": "2ed04ae"
+    }
+  },
   "followupAssets": {},
   "prs": {
     "7": "/helene-ashe-county-landslides-2024",
@@ -293,6 +298,7 @@
     "65": "/lithuania-mounds-hillforts-2026",
     "66": "/pacific-coda-timing-001",
     "67": "/knight-inlet-fjord-slope-change-2026",
-    "69": "/atlantic-oil-slick-source-2015-2026"
+    "69": "/atlantic-oil-slick-source-2015-2026",
+    "70": "/kilauea-ep59-multimodality-2026#followup-continuous-2026-false-alarms"
   }
 }
