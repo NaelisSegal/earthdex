@@ -144,6 +144,10 @@
       "at": "2026-12-28T09:11:14Z",
       "sha": "0fe7418"
     },
+    "lithuania-burial-mounds-2026": {
+      "at": "2026-12-31T11:20:28Z",
+      "sha": "543a1e3"
+    },
     "lithuania-mounds-hillforts-2026": {
       "at": "2026-12-30T12:57:24Z",
       "sha": "9b50315"
@@ -299,6 +303,7 @@
     "66": "/pacific-coda-timing-001",
     "67": "/knight-inlet-fjord-slope-change-2026",
     "69": "/atlantic-oil-slick-source-2015-2026",
-    "70": "/kilauea-ep59-multimodality-2026#followup-continuous-2026-false-alarms"
+    "70": "/kilauea-ep59-multimodality-2026#followup-continuous-2026-false-alarms",
+    "71": "/lithuania-burial-mounds-2026"
   }
 }
