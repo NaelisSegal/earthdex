@@ -1,0 +1,36 @@
+$ python reproduce.py
+
+THE BLIND SCORES: 447 picture tiles
+  Karakul west: 165 usable ice pictures, 12 clear rings, 31 partial (left out: 46 can't tell, 35 open water)
+  all controls: 160 usable ice pictures, 0 clear rings, 5 partial (left out: 30 can't tell, 11 open water)
+    Chatyr-Kul: 27 usable, 4 partial
+    Karakul east: 85 usable, 1 partial
+    Son-Kul: 19 usable, 0 partial
+    Tibetan lake at 34.0 N 81.6 E: 29 usable, 0 partial
+  best score of the winter 'clear ring', 8: 1989-90, 1991-92, 1999-2000, 2000-01, 2014-15, 2021-22, 2022-23, 2024-25
+  best score of the winter 'partial', 13: 1993-94, 1994-95, 1996-97, 2006-07, 2008-09, 2009-10, 2013-14, 2015-16, 2016-17, 2017-18, 2019-20, 2023-24, 2025-26
+  best score of the winter 'none', 16: 1988-89, 1992-93, 1995-96, 1998-99, 2001-02, 2002-03, 2003-04, 2004-05, 2005-06, 2007-08, 2010-11, 2011-12, 2012-13, 2018-19, 2020-21, 2026-27
+  best score of the winter 'can't tell', 2: 1990-91, 1997-98
+THE RING IN SEVEN WINTERS (edges by eye)
+  1989-90 (1989-12-24): 7.9 km west to east, 6.7 km north to south, middle 39.043 N 73.345 E, 0.62 km from the mean
+  1991-92 (1991-12-30): 7.5 km west to east, 8.0 km north to south, middle 39.038 N 73.355 E, 0.36 km from the mean
+  1999-2000 (2000-04-10): 7.8 km west to east, 8.0 km north to south, middle 39.040 N 73.353 E, 0.12 km from the mean
+  2000-01 (2000-12-30): 8.0 km west to east, 9.7 km north to south, middle 39.038 N 73.348 E, 0.34 km from the mean
+  2014-15 (2015-04-12): 8.4 km west to east, 7.5 km north to south, middle 39.036 N 73.353 E, 0.51 km from the mean
+  2022-23 (2022-12-24): 8.4 km west to east, 9.3 km north to south, middle 39.046 N 73.354 E, 0.64 km from the mean
+  2024-25 (2024-12-25): 8.0 km west to east, 8.0 km north to south, middle 39.041 N 73.353 E, 0.13 km from the mean
+  mean middle 39.040 N 73.352 E, mean width 8.0 km west to east and 8.2 km north to south
+  25 December 2024 by brightness: 8.2 x 7.9 km, 50 square km in all, 35 of it dark, middle at 39.043 N 73.352 E
+THE BASIN: biggest circle 9.6 km wide, at 39.037 N 73.346 E, 0.6 km from the ring's mean middle
+THE SAME MARKS IN WINTER AND SPRING?
+  same winter, 2024-12-25 and 2025-05-07: -0.63 with no slide (strongest -0.63 at 0, 0 m)
+  same winter, 2000-12-30 and 2001-05-07: +0.57 with no slide (strongest +0.57 at 0, 0 m)
+  same winter, 2014-12-13 and 2015-04-12: +0.18 with no slide (strongest -0.21 at 800, 800 m)
+  different winters, 2024-12-25 and 2001-05-07: +0.32 with no slide (strongest +0.35 at 300, 0 m)
+  different winters, 2000-12-30 and 2025-05-07: -0.06 with no slide (strongest +0.17 at 700, 500 m)
+  different winters, 2022-12-24 and 2025-05-07: -0.07 with no slide (strongest -0.17 at -1000, -500 m)
+  different winters, 1991-12-30 and 2001-05-07: +0.24 with no slide (strongest +0.27 at 300, 200 m)
+THE FLOES ON 8 DECEMBER 2024: 22 minutes between the pictures, 99 arrows on ice, 49 on land
+  error of the pictures, from land: 0 m east, 0 m north (taken off)
+  middle speed 38 cm/s, heading 19 degrees from north
+  turning +7.7 in 100,000 per second (95% range +4.3 to +9.8), above 0 is anticlockwise

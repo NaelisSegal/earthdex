@@ -1,0 +1,7 @@
+certifi
+numpy
+scipy
+rasterio
+scikit-image
+matplotlib
+pillow
