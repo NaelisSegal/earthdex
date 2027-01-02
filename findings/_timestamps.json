@@ -128,6 +128,10 @@
       "at": "2026-12-30T02:58:28Z",
       "sha": "042b7e9"
     },
+    "karakul-ice-ring": {
+      "at": "2027-01-02T11:08:43Z",
+      "sha": "6dd2e01"
+    },
     "karumba-dawn-waves-2026": {
       "at": "2026-12-28T16:47:19Z",
       "sha": "59b9596"
@@ -310,6 +314,7 @@
     "70": "/kilauea-ep59-multimodality-2026#followup-continuous-2026-false-alarms",
     "71": "/lithuania-burial-mounds-2026",
     "73": "/52-hz-cetacean-call-001",
-    "75": "/greenland-winter-river-2024"
+    "75": "/greenland-winter-river-2024",
+    "76": "/karakul-ice-ring"
   }
 }
