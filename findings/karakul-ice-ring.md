@@ -34,15 +34,8 @@ images:
   after: null
   after_label: null
   width_m: 14000
-  figure: null
-  figures:
-    - label: "The ring in 2024"
-      detail: "Sentinel-2, 2024-12-25, natural colour"
-      src: "findings/assets/karakul-ice-ring/ring-2024.webp"
-    - label: "The ring in 1991"
-      detail: "Landsat 5, 1991-12-30, near-infrared"
-      src: "findings/assets/karakul-ice-ring/ring-1991.webp"
-  figure_caption: "The same place, 33 years apart. Look for the dark band round a pale middle, just left of the centre. Each picture is 14 km wide with north up, and is brightened on its own, so compare shapes and not shades. The black area at the lower right in 1991 is land. Contains modified Copernicus Sentinel data 2024. Landsat image courtesy of the U.S. Geological Survey."
+  figure: "findings/assets/karakul-ice-ring/ring-2024.webp"
+  figure_caption: "The ring on December 25, 2024: a dark band round a pale middle. The picture is 14 km wide, with north up. Contains modified Copernicus Sentinel data 2024."
 
 # The average middle of the ring in the seven winters
 coords:
@@ -64,22 +57,6 @@ summary_rows:
   - label: "Farthest from the average place"
     value: "0.7"
     dim: "km"
-
-viewer_data:
-  highlights:
-    - label: "The ring"
-      note: "A dark band, up to about 3 km wide."
-      boxes:
-        The ring in 2024: [[17, 20, 58, 58]]
-        The ring in 1991: [[19, 22, 56, 59]]
-    - label: "The pale middle"
-      boxes:
-        The ring in 2024: [[30, 30, 26, 28]]
-        The ring in 1991: [[21, 29, 33, 38]]
-    - label: "Dark ice that isn't part of the ring"
-      doubtful: true
-      boxes:
-        The ring in 2024: [[3, 78, 14, 20]]
 
 reproduce:
   command: "python3 findings/code/karakul-ice-ring/reproduce.py"
