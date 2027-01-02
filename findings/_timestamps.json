@@ -32,6 +32,10 @@
       "at": "2026-12-29T21:07:46Z",
       "sha": "d15f002"
     },
+    "bolide-seafloor-cross-correlator-2027": {
+      "at": "2027-01-02T12:42:34Z",
+      "sha": "8cbf685"
+    },
     "bolivia-river-breakthrough-forecast-2031": {
       "at": "2026-12-25T17:47:14Z",
       "sha": "4aa0e12"
@@ -200,6 +204,10 @@
       "at": "2026-12-30T17:52:56Z",
       "sha": "0db711e"
     },
+    "planetary-multimessenger-tomography-2027": {
+      "at": "2027-01-02T12:42:34Z",
+      "sha": "8cbf685"
+    },
     "rogue-wave-azevedo-precursor-audit-2026": {
       "at": "2026-12-29T23:48:52Z",
       "sha": "e2f4bb2"
@@ -316,6 +324,7 @@
     "73": "/52-hz-cetacean-call-001",
     "75": "/greenland-winter-river-2024",
     "76": "/karakul-ice-ring",
-    "77": "/karakul-ice-ring"
+    "77": "/karakul-ice-ring",
+    "78": "/bolide-seafloor-cross-correlator-2027"
   }
 }
