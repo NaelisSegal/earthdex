@@ -112,6 +112,10 @@
       "at": "2026-12-29T21:07:15Z",
       "sha": "5caacc0"
     },
+    "greenland-winter-river-2024": {
+      "at": "2027-01-02T10:13:38Z",
+      "sha": "307c6b2"
+    },
     "gulf-of-guinea-26-second-pulse-001": {
       "at": "2026-12-29T20:58:59Z",
       "sha": "99c9fe8"
@@ -305,6 +309,7 @@
     "69": "/atlantic-oil-slick-source-2015-2026",
     "70": "/kilauea-ep59-multimodality-2026#followup-continuous-2026-false-alarms",
     "71": "/lithuania-burial-mounds-2026",
-    "73": "/52-hz-cetacean-call-001"
+    "73": "/52-hz-cetacean-call-001",
+    "75": "/greenland-winter-river-2024"
   }
 }
